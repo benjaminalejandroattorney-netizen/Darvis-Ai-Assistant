@@ -1,0 +1,5 @@
+.env
+envDarvis/
+__pycache__/
+*.pyc
+Engine/models/

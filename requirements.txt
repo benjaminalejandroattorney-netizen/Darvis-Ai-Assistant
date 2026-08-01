@@ -1,0 +1,11 @@
+eel
+SpeechRecognition
+pyaudio
+pyttsx3
+anthropic
+python-dotenv
+pycaw
+comtypes
+
+# Only needed if STT_ENGINE=vosk in .env (offline speech recognition)
+vosk

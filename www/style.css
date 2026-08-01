@@ -128,6 +128,11 @@ p{
         animation: spin 18s linear infinite;
 }
 
+#micBtn.listening{
+    color: #ff4d4d;
+    box-shadow: 0 0 15px #ff4d4d;
+}
+
 /* for spinning */
 @-webkit-keyframes spin {
     0%  {
@@ -152,11 +157,20 @@ p{
 }
 
 /* for text shadow */
- neon2 {
+@-webkit-keyframes neon2 {
     from {
         text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #fff, 0 0 40px #22BDFF, 0 0 70px #22BDFF, 0 0 80px #22BDFF, 0 0 100px #22BDFF;
     }
     to {
-       text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #fff, 0 0 20px #22BDFF, 0 0 35px #22BDFF, 0 0 40px #22BDFF, 0 0 50px #22BDFF; 
+       text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #fff, 0 0 20px #22BDFF, 0 0 35px #22BDFF, 0 0 40px #22BDFF, 0 0 50px #22BDFF;
+    }
+}
+
+@keyframes neon2 {
+    from {
+        text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #fff, 0 0 40px #22BDFF, 0 0 70px #22BDFF, 0 0 80px #22BDFF, 0 0 100px #22BDFF;
+    }
+    to {
+       text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #fff, 0 0 20px #22BDFF, 0 0 35px #22BDFF, 0 0 40px #22BDFF, 0 0 50px #22BDFF;
     }
 }
